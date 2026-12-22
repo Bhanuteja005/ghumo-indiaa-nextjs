@@ -1,0 +1,122 @@
+[
+  {
+    "route": "/",
+    "width": 1440,
+    "screenshot": "1440-home.png",
+    "title": "Ghumo Indiaa | Journey Your Dream Destination",
+    "contentWidth": 1440,
+    "viewportWidth": 1440
+  },
+  {
+    "route": "/about-us",
+    "width": 1440,
+    "screenshot": "1440-about-us.png",
+    "title": "About Us | Ghumo Indiaa",
+    "contentWidth": 1440,
+    "viewportWidth": 1440
+  },
+  {
+    "route": "/tour-packages",
+    "width": 1440,
+    "screenshot": "1440-tour-packages.png",
+    "title": "Tour Packages | Ghumo Indiaa",
+    "contentWidth": 1440,
+    "viewportWidth": 1440
+  },
+  {
+    "route": "/tour-blogs",
+    "width": 1440,
+    "screenshot": "1440-tour-blogs.png",
+    "title": "Tour Blogs | Ghumo Indiaa",
+    "contentWidth": 1440,
+    "viewportWidth": 1440
+  },
+  {
+    "route": "/contact",
+    "width": 1440,
+    "screenshot": "1440-contact.png",
+    "title": "Contact | Ghumo Indiaa",
+    "contentWidth": 1440,
+    "viewportWidth": 1440
+  },
+  {
+    "route": "/",
+    "width": 768,
+    "screenshot": "768-home.png",
+    "title": "Ghumo Indiaa | Journey Your Dream Destination",
+    "contentWidth": 768,
+    "viewportWidth": 768
+  },
+  {
+    "route": "/about-us",
+    "width": 768,
+    "screenshot": "768-about-us.png",
+    "title": "About Us | Ghumo Indiaa",
+    "contentWidth": 768,
+    "viewportWidth": 768
+  },
+  {
+    "route": "/tour-packages",
+    "width": 768,
+    "screenshot": "768-tour-packages.png",
+    "title": "Tour Packages | Ghumo Indiaa",
+    "contentWidth": 768,
+    "viewportWidth": 768
+  },
+  {
+    "route": "/tour-blogs",
+    "width": 768,
+    "screenshot": "768-tour-blogs.png",
+    "title": "Tour Blogs | Ghumo Indiaa",
+    "contentWidth": 768,
+    "viewportWidth": 768
+  },
+  {
+    "route": "/contact",
+    "width": 768,
+    "screenshot": "768-contact.png",
+    "title": "Contact | Ghumo Indiaa",
+    "contentWidth": 768,
+    "viewportWidth": 768
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "screenshot": "390-home.png",
+    "title": "Ghumo Indiaa | Journey Your Dream Destination",
+    "contentWidth": 390,
+    "viewportWidth": 390
+  },
+  {
+    "route": "/about-us",
+    "width": 390,
+    "screenshot": "390-about-us.png",
+    "title": "About Us | Ghumo Indiaa",
+    "contentWidth": 390,
+    "viewportWidth": 390
+  },
+  {
+    "route": "/tour-packages",
+    "width": 390,
+    "screenshot": "390-tour-packages.png",
+    "title": "Tour Packages | Ghumo Indiaa",
+    "contentWidth": 390,
+    "viewportWidth": 390
+  },
+  {
+    "route": "/tour-blogs",
+    "width": 390,
+    "screenshot": "390-tour-blogs.png",
+    "title": "Tour Blogs | Ghumo Indiaa",
+    "contentWidth": 390,
+    "viewportWidth": 390
+  },
+  {
+    "route": "/contact",
+    "width": 390,
+    "screenshot": "390-contact.png",
+    "title": "Contact | Ghumo Indiaa",
+    "contentWidth": 390,
+    "viewportWidth": 390
+  }
+]
